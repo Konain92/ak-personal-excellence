@@ -1,0 +1,1 @@
+Upload index.html, manifest.json, sw.js and both PNG icons to the repository root. Enable GitHub Pages from main / (root). Open the HTTPS Pages URL in Chrome, then Install app or Add to Home screen. Test save, reopen, copy, and offline mode. Export JSON backups regularly. Never upload personal backups to the public repository.
